@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Mini Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk ikon tombol -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Bagian Playlist (Kiri) -->
+        <div class="playlist-container">
+            <h3>Daftar Putar</h3>
+            <ul id="playlist">
+                <!-- List lagu akan di-generate oleh JavaScript -->
+            </ul>
+        </div>
+
+        <!-- Bagian Player (Tengah) -->
+        <div class="player-container">
+        <!-- Efek cahaya di belakang player -->
+        <div class="glow-effect"></div>
+
+        <div class="music-player">
+            <h2 class="app-title">Pemutar Musik</h2>
+            
+            <div class="cover-container">
+                <img src="" alt="cover lagu" id="cover" class="cover">
+            </div>
+
+            <div class="song-info">
+                <h3 id="title">Judul Lagu</h3>
+                <p id="artist">Nama Artis</p>
+            </div>
+
+            <div class="progress-container">
+                <div class="time-display">
+                    <span id="current-time">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+                <input type="range" id="progress-bar" value="0" min="0" max="100" step="0.1">
+            </div>
+
+            <div class="controls">
+                <button id="prev" class="action-btn">
+                    <i class="fas fa-backward"></i>
+                </button>
+                <button id="play" class="action-btn action-btn-big">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button id="next" class="action-btn">
+                    <i class="fas fa-forward"></i>
+                </button>
+            </div>
+            
+            <audio id="audio" src=""></audio>
+        </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
